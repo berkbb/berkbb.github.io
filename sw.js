@@ -1,4 +1,4 @@
-const CACHE_NAME = 'berkbb-portfolio-cache-v25';
+const CACHE_NAME = 'berkbb-portfolio-cache-v26';
 const ASSETS = [
   './',
   './index.html',
