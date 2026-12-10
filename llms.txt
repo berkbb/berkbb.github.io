@@ -27,6 +27,7 @@ Berk Babadoğan is a professional Software Engineer and Computer Engineer specia
 - **arhivar**: Arhivar, a native Apple Silicon (`arm64`) archive manager for macOS 26+ built with SwiftUI and Liquid Glass on top of 7-Zip (Swift, GPL-3.0, Babadogan Tech and Edu).
 - **copiator**: Copiator, a native backup and sync app for macOS 26+ built with SwiftUI and Liquid Glass on top of rsync (Swift, GPL-3.0, Babadogan Tech and Edu).
 - **curatare**: Curatare, a native, high-assurance macOS system cleaner, library orphan auditor, and application and plugin uninstaller (Swift, GPL-3.0, Babadogan Tech and Edu).
+- **descarcator**: Descarcator, a native Apple Silicon (`arm64`) download manager, BitTorrent client, and remote file manager for macOS 26+ built with SwiftUI and Liquid Glass on top of aria2, Transmission, and rclone (Swift, GPL-3.0, Babadogan Tech and Edu).
 - **paravan**: Paravan, a native network monitor and application firewall for macOS 26+ written in Swift 6.2 with SwiftUI and Liquid Glass (Swift, GPL-3.0, Babadogan Tech and Edu).
 - **verificator**: Verificator, a native macOS 26+ forensic application bundle (`.app`) inspector, digital signature, and dylib injection auditor (Swift, GPL-3.0, Babadogan Tech and Edu).
 - **pitwall-updater**: Custom F1 TV Manager application for unsupported Android/Google TV sets (Kotlin, Jetpack Compose, on-device DEX patching, split APK installer).
